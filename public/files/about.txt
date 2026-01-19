@@ -1,0 +1,10 @@
+Hello! I'm Piyush Ranjan Singh.
+
+I am a Software Engineer at EY Parthenon with a strong background in full-stack development, cloud computing, and AI integration. I enjoy building scalable systems and solving complex problems.
+
+Achievements:
+- Successfully led multiple early-stage projects and delivered high-quality POCs, earning an early promotion at EY Parthenon.
+- 5 Stars on HackerRank; 4 Stars on CodeChef and Top 16% on Leetcode.
+- Finalist in Smart India Hackathon (SIH) 2024, competing against 50,000+ entrants nationwide.
+- Qualified Flipkart Grid 5.0 among 4 lakh participants.
+- Cleared JEE Main & Advanced 2021, achieving a rank in the top 1.5% among 1.2 million candidates.
