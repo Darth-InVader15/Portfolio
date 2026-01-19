@@ -1,10 +1,1 @@
-#root {
-  /* background-color: black; */
-  background-image: "/src/assets/bg.gif";
-  color: greenyellow;
-  max-width: 1920px;
-  margin: 0 auto;
-  padding: 2rem;
-  /* text-align: center; */
-}
-
+/* Styles moved to index.css */

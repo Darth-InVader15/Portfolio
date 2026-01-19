@@ -1,0 +1,9 @@
+Programming Languages: Python, C++, JavaScript, TypeScript, SQL
+
+Frameworks and Libraries: React, Next.js, Node.js, Express.js, FastAPI, Flask, Redux, NumPy
+
+Databases and Caching: PostgreSQL, MongoDB, Redis, SQLite, Query Optimization, Indexing
+
+Cloud and DevOps: AWS (EC2, S3, Lambda), Azure, Docker, Kubernetes, Git, GitHub Actions, CI/CD
+
+Computer Science Fundamentals: Data Structures, Algorithms, System Design, Object-Oriented Programming, Concurrency, Operating Systems, Computer Networks, DBMS, Linear Algebra

@@ -1,0 +1,11 @@
+Software Engineer @ EY Parthenon (June 2025 – Present)
+- Developed and deployed a Contract Automation Platform for clients using TypeScript (React) and Python (Flask), reducing manual document workflows by 90%. Containerized microservices using Docker and managed deployments on Azure to ensure high availability. Designed a custom document signing microservice, decoupling dependency on third-party vendors like DocuSign.
+- Engineered an end-to-end Data Visualization Pipeline automating the ETL process from Qualtrics to PowerPoint. Utilized Pandas for complex data manipulation and integrated OpenAI’s API to build a generative AI engine. Optimised the ETL algorithms using NumPy vectorization techniques, reducing data processing runtime by 60% compared to legacy iterative methods.
+- Revamped the legacy Internal Admin Dashboard used by operations teams. Diagnosed API bottlenecks and implemented a Redis caching strategy for frequently accessed endpoints, reducing average query latency by 65% (300ms to <100ms).
+
+Software Engineering Intern @ ChamakSaathi (June 2024 – August 2024)
+- Engineered the core web architecture using the MERN Stack, implementing Redux for global state management. Optimized frontend rendering performance by 35% through code-splitting and lazy loading, while securing the backend with JWT-based authentication and stateless session management.
+- Developed a GenAI-powered Chatbot Microservice on AWS EC2, integrating the OpenAI API to provide real-time, context-aware user recommendations. Designed the API to handle concurrent user sessions, reducing response latency by caching frequent queries in Redis.
+
+Software Development Project Intern @ National Institute of Technology, Kurukshetra (January 2024 – June 2024)
+- Architected a scalable Campus E-commerce Marketplace using the MERN Stack and Redux, featuring vendor dashboards and simulated payments; integrated a Scrapy pipeline to scrape and aggregate external product data for competitive pricing analysis.
